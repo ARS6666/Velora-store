@@ -1,0 +1,167 @@
+/* =========================================
+   VELORA HOMEPAGE
+   ========================================= */
+
+.vl-home {
+  overflow: hidden;
+}
+
+.vl-hero {
+  min-height: calc(100vh - 118px);
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #d7d1c8;
+}
+
+.vl-hero-image {
+  position: absolute;
+  inset: 0;
+}
+
+.vl-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.vl-hero-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.52) 0%,
+    rgba(0, 0, 0, 0.25) 40%,
+    rgba(0, 0, 0, 0.02) 100%
+  );
+}
+
+.vl-hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  padding-left: max(80px, calc((100vw - 1440px) / 2));
+  padding-right: 40px;
+  padding-top: 40px;
+}
+
+.vl-hero-label {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.vl-hero-content h1 {
+  font-family: var(--vl-font-heading);
+  font-size: clamp(60px, 8vw, 118px);
+  line-height: 0.92;
+  letter-spacing: -3px;
+  font-weight: 500;
+}
+
+.vl-hero-content p {
+  margin-top: 28px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.vl-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+
+  margin-top: 36px;
+  padding: 17px 24px;
+
+  background: white;
+  color: var(--vl-black);
+
+  font-size: 11px;
+  letter-spacing: 1.2px;
+
+  transition: all var(--vl-transition);
+}
+
+.vl-hero-cta:hover {
+  background: var(--vl-black);
+  color: white;
+}
+
+.vl-hero-bottom {
+  position: absolute;
+  z-index: 3;
+  left: 40px;
+  right: 40px;
+  bottom: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color: white;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 768px) {
+  .vl-hero {
+    min-height: calc(100svh - 104px);
+  }
+
+  .vl-hero-image img {
+    object-position: 58% center;
+  }
+
+  .vl-hero-image::after {
+    background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.48),
+      rgba(0, 0, 0, 0.12)
+    );
+  }
+
+  .vl-hero-content {
+    padding-left: 24px;
+    padding-right: 24px;
+    padding-top: 0;
+  }
+
+  .vl-hero-content h1 {
+    font-size: clamp(54px, 14vw, 85px);
+    letter-spacing: -2px;
+  }
+
+  .vl-hero-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+  }
+
+  .vl-hero-content p {
+    font-size: 13px;
+    margin-top: 22px;
+  }
+
+  .vl-hero-cta {
+    margin-top: 28px;
+    padding: 15px 20px;
+  }
+
+  .vl-hero-bottom {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    font-size: 9px;
+  }
+
+  .vl-hero-bottom-center {
+    display: none;
+  }
+}
