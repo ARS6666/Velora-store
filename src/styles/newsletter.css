@@ -1,0 +1,93 @@
+/* =========================================
+   VELORA NEWSLETTER
+   ========================================= */
+
+.vl-newsletter {
+  padding: 110px 20px;
+  background: #ebe7e0;
+}
+
+.vl-newsletter-inner {
+  width: min(100%, 600px);
+  margin: auto;
+  text-align: center;
+}
+
+.vl-newsletter-inner h2 {
+  margin-top: 18px;
+
+  font-family: var(--vl-font-heading);
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 400;
+}
+
+.vl-newsletter-inner > p {
+  margin-top: 18px;
+
+  font-size: 12px;
+  line-height: 1.9;
+  color: var(--vl-muted);
+}
+
+.vl-newsletter-form {
+  margin: 35px auto 0;
+  width: min(100%, 450px);
+
+  display: flex;
+  align-items: center;
+
+  border-bottom: 1px solid #222;
+}
+
+.vl-newsletter-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 18px 0;
+
+  background: transparent;
+  color: var(--vl-black);
+  font-size: 12px;
+}
+
+.vl-newsletter-form input::placeholder {
+  color: #777;
+}
+
+.vl-newsletter-form button {
+  width: 48px;
+  height: 48px;
+
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: transform var(--vl-transition);
+}
+
+.vl-newsletter-form button:hover {
+  transform: translateX(4px);
+}
+
+.vl-newsletter-note {
+  display: block;
+  margin-top: 22px;
+
+  font-size: 8px;
+  letter-spacing: 1.3px;
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .vl-newsletter {
+    padding: 75px 20px;
+  }
+
+  .vl-newsletter-inner h2 {
+    font-size: 37px;
+  }
+
+  .vl-newsletter-inner > p {
+    font-size: 11px;
+  }
+}
