@@ -1,0 +1,477 @@
+/* =========================================
+   VELORA SHOP PAGE
+   ========================================= */
+
+.vl-shop-page {
+  background: var(--vl-bg);
+}
+
+/* HEADER */
+
+.vl-shop-header {
+  padding: 75px 0 65px;
+  border-bottom: 1px solid var(--vl-border);
+}
+
+.vl-shop-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.vl-shop-header-index {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: var(--vl-muted);
+}
+
+.vl-shop-header h1 {
+  margin-top: 25px;
+  font-family: var(--vl-font-heading);
+  font-weight: 400;
+  font-size: clamp(55px, 8vw, 95px);
+  letter-spacing: -2px;
+}
+
+.vl-shop-header p {
+  margin-top: 18px;
+  max-width: 450px;
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--vl-muted);
+}
+
+/* CONTENT */
+
+.vl-shop-content {
+  padding: 35px 0 100px;
+}
+
+/* TOOLBAR */
+
+.vl-shop-toolbar {
+  min-height: 60px;
+  border-bottom: 1px solid var(--vl-border);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.vl-shop-filter-toggle {
+  background: transparent;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.vl-shop-result-count {
+  color: var(--vl-muted);
+  font-size: 10px;
+  letter-spacing: 1.3px;
+}
+
+.vl-shop-sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vl-shop-sort label {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: var(--vl-muted);
+}
+
+.vl-shop-sort select {
+  background: transparent;
+  color: var(--vl-black);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+/* FILTER PANEL */
+
+.vl-shop-filter-panel {
+  padding: 35px 0;
+  border-bottom: 1px solid var(--vl-border);
+
+  display: grid;
+  grid-template-columns: 1.1fr 1.8fr 1fr auto;
+  align-items: start;
+  gap: 35px;
+}
+
+.vl-shop-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vl-shop-filter-group > label {
+  font-size: 9px;
+  letter-spacing: 1.4px;
+  color: var(--vl-muted);
+}
+
+.vl-shop-search-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  border-bottom: 1px solid var(--vl-border);
+  padding-bottom: 12px;
+}
+
+.vl-shop-search-input input {
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  font-size: 11px;
+}
+
+.vl-shop-search-input button {
+  background: transparent;
+  display: flex;
+}
+
+.vl-shop-category-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vl-shop-category-options button {
+  background: transparent;
+  border: 1px solid var(--vl-border);
+
+  padding: 9px 12px;
+  font-size: 10px;
+
+  transition: all var(--vl-transition);
+}
+
+.vl-shop-category-options button:hover,
+.vl-shop-category-options button.vl-shop-category-active {
+  background: var(--vl-black);
+  color: white;
+  border-color: var(--vl-black);
+}
+
+.vl-shop-price-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.vl-shop-price-row input {
+  width: 100%;
+  accent-color: var(--vl-black);
+  cursor: pointer;
+}
+
+.vl-shop-price-row span {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.vl-shop-reset {
+  background: transparent;
+  border-bottom: 1px solid var(--vl-black);
+  padding-bottom: 8px;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+/* GRID */
+
+.vl-shop-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 35px 20px;
+  margin-top: 35px;
+}
+
+.vl-shop-card {
+  min-width: 0;
+}
+
+.vl-shop-card-image {
+  position: relative;
+  overflow: hidden;
+  background: #eae6df;
+  height: 430px;
+}
+
+.vl-shop-card-image > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: transform 0.7s ease;
+}
+
+.vl-shop-card:hover .vl-shop-card-image > img {
+  transform: scale(1.05);
+}
+
+.vl-shop-card-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+
+  background: white;
+  color: black;
+
+  padding: 8px 11px;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.vl-shop-quickview {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--vl-black);
+
+  font-size: 9px;
+  letter-spacing: 1.3px;
+
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all var(--vl-transition);
+}
+
+.vl-shop-card:hover .vl-shop-quickview {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.vl-shop-quickview:hover {
+  background: var(--vl-black);
+  color: white;
+}
+
+.vl-shop-card-info {
+  padding-top: 17px;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.vl-shop-card-info h3 {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.vl-shop-card-info > div:first-child > span {
+  display: block;
+  margin-top: 8px;
+
+  color: var(--vl-muted);
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.vl-shop-card-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.vl-shop-card-price del {
+  font-size: 10px;
+  color: var(--vl-muted);
+}
+
+/* EMPTY STATE */
+
+.vl-shop-empty {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.vl-shop-empty h2 {
+  font-family: var(--vl-font-heading);
+  font-size: 36px;
+  font-weight: 400;
+}
+
+.vl-shop-empty p {
+  margin-top: 15px;
+  font-size: 12px;
+  color: var(--vl-muted);
+}
+
+.vl-shop-empty button {
+  margin-top: 30px;
+  padding: 15px 25px;
+
+  background: var(--vl-black);
+  color: white;
+
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .vl-shop-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .vl-shop-card-image {
+    height: 390px;
+  }
+
+  .vl-shop-filter-panel {
+    grid-template-columns: 1fr 2fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .vl-shop-header {
+    padding: 55px 0 45px;
+  }
+
+  .vl-shop-header h1 {
+    font-size: 65px;
+  }
+
+  .vl-shop-toolbar {
+    flex-wrap: wrap;
+    padding: 15px 0;
+  }
+
+  .vl-shop-result-count {
+    margin-left: auto;
+  }
+
+  .vl-shop-sort {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .vl-shop-filter-panel {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .vl-shop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 14px;
+  }
+
+  .vl-shop-card-image {
+    height: 360px;
+  }
+
+  .vl-shop-quickview {
+    opacity: 1;
+    transform: translateY(0);
+    height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .vl-shop-header h1 {
+    font-size: 53px;
+  }
+
+  .vl-shop-header p {
+    font-size: 11px;
+  }
+
+  .vl-shop-grid {
+    gap: 25px 10px;
+  }
+
+  .vl-shop-card-image {
+    height: 255px;
+  }
+
+  .vl-shop-card-badge {
+    top: 9px;
+    left: 9px;
+    padding: 6px 8px;
+    font-size: 7px;
+  }
+
+  .vl-shop-quickview {
+    left: 7px;
+    right: 7px;
+    bottom: 7px;
+    height: 35px;
+    font-size: 8px;
+    gap: 6px;
+  }
+
+  .vl-shop-card-info {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .vl-shop-card-price {
+    align-items: flex-start;
+  }
+}
+
+
+
+/* PRODUCT DETAIL LINKS */
+
+.vl-shop-image-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.vl-shop-image-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.vl-shop-card:hover .vl-shop-image-link img {
+  transform: scale(1.045);
+}
+
+.vl-shop-name-link {
+  display: inline-block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.vl-shop-name-link h3 {
+  transition: color 0.25s ease;
+}
+
+.vl-shop-name-link:hover h3 {
+  color: var(--vl-accent);
+}

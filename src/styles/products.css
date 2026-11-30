@@ -1,0 +1,202 @@
+/* =========================================
+   VELORA FEATURED PRODUCTS
+   ========================================= */
+
+.vl-products-section {
+  padding: 10px 0 110px;
+}
+
+.vl-products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.vl-product-card {
+  min-width: 0;
+}
+
+.vl-product-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  background: #eae6df;
+}
+
+.vl-product-image {
+  display: block;
+  height: 420px;
+  overflow: hidden;
+}
+
+.vl-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.vl-product-card:hover .vl-product-image img {
+  transform: scale(1.04);
+}
+
+.vl-product-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+
+  background: white;
+  color: var(--vl-black);
+
+  padding: 8px 11px;
+  font-size: 8px;
+  letter-spacing: 1.2px;
+}
+
+.vl-product-wishlist {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+
+  width: 36px;
+  height: 36px;
+
+  background: white;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: background var(--vl-transition);
+}
+
+.vl-product-wishlist:hover {
+  background: #e8e4de;
+}
+
+.vl-product-quick-add {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+
+  height: 46px;
+  background: rgba(255, 255, 255, 0.96);
+  color: var(--vl-black);
+
+  font-size: 10px;
+  letter-spacing: 1.4px;
+
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all var(--vl-transition);
+}
+
+.vl-product-card:hover .vl-product-quick-add {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.vl-product-quick-add:hover {
+  background: var(--vl-black);
+  color: white;
+}
+
+.vl-product-info {
+  padding-top: 17px;
+}
+
+.vl-product-meta {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.vl-product-meta h3 {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.vl-product-meta p {
+  margin-top: 7px;
+  color: var(--vl-muted);
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.vl-product-price {
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+@media (max-width: 1000px) {
+  .vl-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 16px;
+  }
+
+  .vl-product-image {
+    height: 460px;
+  }
+
+  .vl-product-quick-add {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .vl-products-section {
+    padding: 0 0 75px;
+  }
+
+  .vl-products-grid {
+    gap: 28px 12px;
+  }
+
+  .vl-product-image {
+    height: 270px;
+  }
+
+  .vl-product-badge {
+    top: 10px;
+    left: 10px;
+    padding: 6px 8px;
+    font-size: 7px;
+  }
+
+  .vl-product-wishlist {
+    width: 30px;
+    height: 30px;
+    top: 9px;
+    right: 9px;
+  }
+
+  .vl-product-quick-add {
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    height: 38px;
+    font-size: 9px;
+  }
+
+  .vl-product-meta {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .vl-product-meta h3 {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .vl-product-meta p {
+    font-size: 8px;
+  }
+
+  .vl-product-price {
+    font-size: 11px;
+  }
+}
